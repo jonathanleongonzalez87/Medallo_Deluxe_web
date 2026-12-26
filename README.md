@@ -8,10 +8,13 @@ Prototipo jugable de **Medallo Deluxe**, un rompecabezas isométrico de vehícul
 |---|---|---|
 | ![Nivel A](capturas/nivel_a_tutorial.jpg) | ![Nivel D](capturas/nivel_d_grande.jpg) | ![Marcas](capturas/nivel_d_marcas_de_arte.jpg) |
 
+*Capturas de una versión anterior: la interfaz y los niveles actuales son distintos.*
+
 ## Cómo se juega
 - Toca un vehículo para sacarlo del parqueadero hacia los andenes. Los largos salen solo a lo largo de su eje (recto o en diagonal); los cortos, en cualquier dirección.
-- Los pasajeros del circuito abordan el vehículo de su color cuando pasan por la ventana de abordaje.
-- Ganas al sacar todos los vehículos de servicio; pierdes si los 4 andenes normales se llenan. El VIP es un comodín de una vez por nivel. Los grises son obstáculos y no hace falta sacarlos.
-- Botones: Deshacer, Reiniciar, VIP. Tecla M: silencio. 10 niveles.
+- Los pasajeros del circuito abordan el vehículo de su color cuando pasan por la ventana de abordaje. Hay 3 andenes normales, más el VIP y 3 con candado que se abren con estrellas.
+- Ganas al sacar todos los vehículos de servicio; pierdes si se llenan todos los andenes normales abiertos. Los grises son obstáculos y no hace falta sacarlos.
+- Cada nivel da de 1 a 3 estrellas. Se gastan en abrir un andén con candado (3), usar el VIP (5, una vez por nivel) o pedir una pista (1).
+- Botones: Deshacer, Reiniciar, Pista y VIP. Tecla M: silencio. 100 niveles.
 
 El arte es provisional (imágenes de referencia y formas de prueba). Este repositorio solo contiene el build web; el código está en el repositorio del proyecto.
