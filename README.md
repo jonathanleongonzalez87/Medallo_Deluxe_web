@@ -4,11 +4,9 @@ Prototipo jugable de **Medallo Deluxe**, un rompecabezas isométrico de vehícul
 
 **Jugar:** https://jonathanleongonzalez87.github.io/Medallo_Deluxe_web/ (funciona en el celular y en el computador; mejor en vertical).
 
-| Nivel A (tutorial) | Nivel D (10×10) | Con marcas de arte |
+| Día | Atardecer | Noche |
 |---|---|---|
-| ![Nivel A](capturas/nivel_a_tutorial.jpg) | ![Nivel D](capturas/nivel_d_grande.jpg) | ![Marcas](capturas/nivel_d_marcas_de_arte.jpg) |
-
-*Capturas de una versión anterior: la interfaz y los niveles actuales son distintos.*
+| ![Día](capturas/juego_dia.jpg) | ![Atardecer](capturas/juego_tarde.jpg) | ![Noche](capturas/juego_noche.jpg) |
 
 ## Cómo se juega
 - Toca un vehículo para sacarlo del parqueadero hacia los andenes. Los largos salen solo a lo largo de su eje (recto o en diagonal); los cortos, en cualquier dirección.
@@ -17,4 +15,4 @@ Prototipo jugable de **Medallo Deluxe**, un rompecabezas isométrico de vehícul
 - Cada nivel da de 1 a 3 estrellas. Se gastan en abrir un andén con candado (3), usar el VIP (5, una vez por nivel) o pedir una pista (1).
 - Botones: Deshacer, Reiniciar, Pista y VIP. Tecla M: silencio. 100 niveles.
 
-El arte es provisional (imágenes de referencia y formas de prueba). Este repositorio solo contiene el build web; el código está en el repositorio del proyecto.
+Los vehículos ya tienen arte final, con niveles de día, atardecer y noche; el resto del arte es provisional. Este repositorio solo contiene el build web; el código está en el repositorio del proyecto.
