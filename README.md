@@ -15,4 +15,4 @@ Prototipo jugable de **Medallo Deluxe**, un rompecabezas isométrico de vehícul
 - Cada nivel da de 1 a 3 estrellas. Se gastan en abrir un andén con candado (3), usar el VIP (5, una vez por nivel) o pedir una pista (1).
 - Botones: Deshacer, Reiniciar, Pista y VIP. Tecla M: silencio. 100 niveles.
 
-Los vehículos ya tienen arte final, con niveles de día, atardecer y noche; el resto del arte es provisional. Este repositorio solo contiene el build web; el código está en el repositorio del proyecto.
+Los vehículos tienen arte final, con niveles de día, atardecer y noche, y el escenario de la Terminal del Sur ya está en su versión de día (las demás horas lo tiñen); el resto del arte es provisional. Este repositorio solo contiene el build web; el código está en el repositorio del proyecto.
